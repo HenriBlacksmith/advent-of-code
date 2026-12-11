@@ -1,3 +1,6 @@
+import pathlib
+
+
 def solution(forest_map: list[str]) -> int:
     square_count = 0
     n = len(forest_map)
@@ -71,3 +74,7 @@ test_maps = [
 ]
 for test_map in test_maps:
     assert solution(test_map[0]) == test_map[1]
+
+with open(f"{pathlib.Path(__file__).parent.resolve()}/input.txt") as input_file:
+    input = input_file.readlines()
+print(solution(input))  # 316
