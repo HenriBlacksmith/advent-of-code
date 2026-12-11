@@ -73,6 +73,7 @@ def solution(program: str) -> int:
             position += 1
     return position
 
+
 for program, value in test_programs.items():
     print(program, value, solution(program))
     assert solution(program) == value
